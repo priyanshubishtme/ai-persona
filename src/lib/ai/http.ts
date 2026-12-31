@@ -17,6 +17,7 @@ export async function postJson(
   try {
     response = await fetchImpl(url, {
       method: "POST",
+      cache: "no-store",
       headers: { "content-type": "application/json", ...headers },
       body: JSON.stringify(body),
       signal,

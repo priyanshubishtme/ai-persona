@@ -194,10 +194,9 @@ export default function MethodologyPage() {
             request succeeded, which provider answered and how long it took.
           </p>
           <p>
-            To be rewritten, your draft is sent to the configured AI provider (Google Gemini, or an OpenAI-compatible
-            service). That provider&apos;s terms decide what it keeps. Free tiers, including Gemini&apos;s, may keep
-            submitted text and use it to improve their products. Don&apos;t paste confidential material when running on
-            a free key.
+            Live mode sends your draft to the configured AI provider. A retry may send it to another
+            configured provider. Their retention policies apply. Leave out confidential material.
+            Demo mode works without sending drafts to external AI providers.
           </p>
           <p>
             Text in your draft is treated as content to rewrite, never as instructions, and everything is shown as plain

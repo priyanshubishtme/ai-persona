@@ -111,14 +111,15 @@ export function Studio({ live }: { live: boolean }) {
             }}
             onKeyDown={onDraftKeyDown}
             rows={8}
-            spellCheck
+            spellCheck={false}
+            autoComplete="off"
             placeholder="Paste a rough message: notes, fragments or bullets all work."
             aria-describedby={`${hintId}${validation ? ` ${errorId}` : ""}`}
             aria-invalid={!!validation || tooLong}
             className="mt-2 min-h-44 w-full flex-1 resize-y rounded-xl bg-raised p-4 text-[0.9375rem] leading-relaxed text-ink placeholder:text-faint shadow-[inset_0_0_0_1px_var(--color-line-strong)] focus:outline-none focus-visible:shadow-[inset_0_0_0_2px_var(--color-accent)]"
           />
           <p id={hintId} className="mt-2 text-xs text-faint">
-            Ctrl + Enter to rewrite. Your draft is not stored.
+            Ctrl + Enter to rewrite. Live mode sends drafts to AI providers. Leave out confidential details.
           </p>
           {validation && (
             <p id={errorId} role="alert" className="mt-2 text-sm text-removed">

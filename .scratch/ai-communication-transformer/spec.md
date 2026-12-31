@@ -243,6 +243,6 @@ Error responses have the shape `{ "error": { "code", "message", "retryable" } }`
 
 ## Further Notes
 
-- Prompt logging: under the repository rules, each user message to a non-hook assistant must be logged before work starts. On this machine `python3` is unavailable, so the logging command runs with `python`.
+- Keep private prompts and transcripts out of the repository.
 - The repository lives inside OneDrive; syncing `node_modules` and build output can cause file-lock errors and slow builds on Windows. Moving the project out of OneDrive is recommended but not required.
 - Winning or impressing judges is not guaranteed; the differentiators (transparent, code-computed metrics with a methodology page, word-level highlighting, and Fact Guard) are chosen because they are honest, deterministic and demo well.

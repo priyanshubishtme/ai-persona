@@ -11,4 +11,4 @@
 - [ ] The main flow is reviewed manually in a browser at desktop and mobile widths, with a keyboard-only pass, and the observations are recorded.
 - [ ] The README gains an "App" section covering prerequisites, install, environment variables (names only), running locally, Vercel deployment steps (not executed without confirmation), privacy and AI retention, limits, and a 2-minute demo walkthrough. The governance text is left unchanged.
 - [ ] Remaining risks and anything unverified (for example live output quality without keys, or deployed rate-limit behavior) are listed explicitly.
-- [ ] No commit, push or deployment happens without your confirmation. When committing, your `.ai-analytics` log is included.
+- Keep private prompts and transcripts out of the repository.

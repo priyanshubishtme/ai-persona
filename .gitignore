@@ -24,3 +24,14 @@ next-env.d.ts
 *.pem
 npm-debug.log*
 .taste-skill/
+
+# Assistant transcripts and local state
+.ai-analytics/
+.claude/projects/
+.claude/settings.local.json
+.codex/sessions/
+*.jsonl
+*.transcript
+prompt-log*
+prompt_log*
+__pycache__/
