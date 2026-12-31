@@ -2,6 +2,10 @@
 
 > One draft. Every audience.
 
+**Where to start**
+
+Draft a short meeting reminder with a date and a deadline. Compare the four versions and check that each preserves both details. Contributors should use fictional examples because this project records development prompts.
+
 Alter rewrites a single draft for four different audiences without changing the facts. You paste a message, choose a persona or all four at once, and get back:
 
 - the rewritten text;
@@ -533,3 +537,7 @@ Defined in `ai-governance.json` → `categories`, in this priority order:
 - Identity is whatever each member puts in git config, and members can skip committing their log. Missing logs mean missing data, not zero AI use.
 - Spot-check 20–30 entries against the rubric before trusting the numbers.
 - `AGENTS.md` is the source of truth; copy its body into `.github/copilot-instructions.md` after edits (a test checks this).
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
